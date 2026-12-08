@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tommyliu2009.github.io/malaysia-birdnest-miaoli/sitemap.xml
